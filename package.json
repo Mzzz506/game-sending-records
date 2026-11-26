@@ -1,0 +1,12 @@
+{
+  "name": "game-sending-records",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "publish": "node --experimental-strip-types src/publish_records.ts",
+    "test": "node --experimental-strip-types test/record_publisher.test.ts"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  }
+}
